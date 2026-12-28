@@ -1,4 +1,4 @@
-/*! NAVISCHOOL landing c2961b5d */
+/*! NAVISCHOOL landing cdf34fe9 */
 (function(){var CFG={"u":"https://uahdpwxwzxixekybrjwo.supabase.co","k":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVhaGRwd3h3enhpeGVreWJyandvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg0MDQ5NjIsImV4cCI6MjExMzk4MDk2Mn0.CxoVHKOt7VIe5TeySgwnj_Z3lBvFm-Xf7p2o1a_DunA"};
 var R=document.getElementById('nvLand');if(!R)return;var W=window,D=document;
 var bar=R.querySelector('.nl-progress span'),art=R.querySelector('.nl-art'),apply=R.querySelector('#apply'),fl=R.querySelector('.nl-float'),seen=false;
