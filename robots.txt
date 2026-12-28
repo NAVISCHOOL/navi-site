@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://navischoolceo-hp.github.io/navischool/sitemap.xml
