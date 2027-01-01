@@ -274,4 +274,5 @@
   }
   #navi-insight-landing .method-grid { gap: 2rem; }
 }
-
+/* 2027-01-02: 밝은 신청 구역에서 안 보이던 신청 단계·안내 글자 */
+#navi-insight-landing #apply .apply-steps, #navi-insight-landing #apply .apply-form-note { color: var(--ink); }
